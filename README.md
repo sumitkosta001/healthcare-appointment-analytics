@@ -240,3 +240,10 @@ Select the `.venv` Python kernel in your notebook environment to execute all cel
 | :--- | :--- |
 | [SQL Analysis Documentation](docs/SQL_ANALYSIS.md) | Detailed walkthrough of all SQL queries, verified findings, and business interpretations across all five SQL scripts. |
 | [Business Insights Report](reports/business_insights.md) | Executive business analysis report with key findings, operational patterns, and strategic recommendations. |
+
+## 👨‍💻 Author
+
+**Sumit Kosta**  
+B.Tech, Electrical Engineering — National Institute of Technology Rourkela
+
+- GitHub: [@sumitkosta001](https://github.com/sumitkosta001) 
